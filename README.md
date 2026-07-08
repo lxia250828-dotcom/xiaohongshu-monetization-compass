@@ -20,6 +20,6 @@ E:\航海家\作业20260607\MediaCrawler
 - 生成商业机会卡
 - 生成 MVP 验证动作清单
 
-## 注意
+## 当前部署边界
 
-GitHub Pages 只能托管静态页面，不能运行 Python 采集与分析后台。完整后台需要本地启动，或后续部署到云服务器。
+GitHub Pages 只托管静态落地页。完整采集与分析后台保持本地启动，不部署 Render、Railway 或 VPS。

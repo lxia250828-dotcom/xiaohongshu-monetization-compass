@@ -132,6 +132,14 @@ h3 {
   margin-top: 28px;
 }
 
+.local-note {
+  max-width: 680px;
+  margin-top: 16px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 .primary-btn,
 .secondary-btn {
   display: inline-flex;
@@ -146,6 +154,10 @@ h3 {
 .primary-btn {
   background: #fff;
   color: var(--teal-dark);
+}
+
+.hero-actions .primary-btn:first-child {
+  background: #aee1d9;
 }
 
 .secondary-btn {
